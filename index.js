@@ -15,6 +15,7 @@ app.post("/feed", (req, res) => {
     food: "meat",
     amount: 1
   });
+  console.log("🍖 Food Service was called!");
 });
 
 const PORT = process.env.PORT || 3000;
